@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">CookingNotebook</string>
+
+    <!-- Bottom nav labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Screen placeholder labels (remove once real UI exists) -->
+    <string name="screen_home">Home Screen</string>
+    <string name="screen_search">Search Screen</string>
+    <string name="screen_favorites">Favorites Screen</string>
+    <string name="screen_detail">Detail Screen — Recipe #%d</string>
+    <string name="screen_editor_new">Editor — New Recipe</string>
+    <string name="screen_editor_edit">Editor — Editing Recipe #%d</string>
+    <string name="screen_settings">Settings Screen</string>
+    <string name="nav_add_recipe">Add recipe</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+
+    <!-- Recipe card -->
+    <string name="card_favorite">Toggle favorite</string>
+    <string name="card_min_format">%d min</string>
+    <string name="card_kcal_format">%d kcal</string>
+
+    <!-- Detail screen labels -->
+    <string name="detail_time">Time</string>
+    <string name="detail_level">Level</string>
+    <string name="detail_calories">Calorie</string>
+    <string name="detail_servings">Serving</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_ingredients">Ingredients</string>
+    <string name="detail_instructions">Instructions</string>
+    <string name="detail_min_format">%d min</string>
+    <string name="detail_kcal_format">%d kcal</string>
+    <string name="detail_step">Step %d</string>
+
+    <!-- EditorScreen header -->
+    <string name="editor_create_title">Create Recipe:</string>
+    <string name="editor_edit_title">Edit Recipe:</string>
+
+    <!-- Photo section -->
+    <string name="editor_photo_label">Recipe Photo:</string>
+    <string name="editor_add_photo">Add photo</string>
+
+    <!-- Text fields -->
+    <string name="editor_title_label">Recipe Title *</string>
+    <string name="editor_title_hint">e.g, Spaghetti Carbonara</string>
+    <string name="editor_description_label">Recipe Description *</string>
+    <string name="editor_description_hint">Describe your recipe …</string>
+
+    <!-- Dropdowns and numeric fields -->
+    <string name="editor_category_label">Category *</string>
+    <string name="editor_level_label">Level *</string>
+    <string name="editor_calories_label">Calories *</string>
+    <string name="editor_servings_label">Serving *</string>
+    <string name="editor_time_label">Time (minutes) *</string>
+    <string name="editor_select">Select</string>
+
+    <!-- Dynamic lists -->
+    <string name="editor_preparation_steps">Preparation Steps</string>
+    <string name="editor_add_ingredient">+ Add Ingredient</string>
+    <string name="editor_add_step">+ Add Step</string>
+    <string name="editor_no_ingredients">No ingredients added yet. Click \"Add Ingredient\" to start</string>
+    <string name="editor_no_steps">No steps added yet. Click \"Add Step\" to start</string>
+    <string name="editor_ingredient_name_hint">Ingredient name</string>
+    <string name="editor_ingredient_amount_hint">Amount (e.g., 2 cups)</string>
+    <string name="editor_step_hint">Step %d instructions…</string>
+    <string name="editor_add_new_ingredient">+ Add \"%s\" as new</string>
+
+    <!-- Buttons -->
+    <string name="editor_save">Save Recipe</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_delete_item">Delete item</string>
+
+    <string name="search_hint">Search recipes…</string>
+    <string name="search_filter">Filter</string>
+    <string name="search_results">%d recipes found</string>
+    <string name="search_clear_filters">Clear all filters</string>
+    <string name="filter_title">Filter Recipes</string>
+    <string name="filter_subtitle">Refine your search with categories and ranges</string>
+    <string name="filter_categories">Categories</string>
+    <string name="filter_difficulty">Difficulty Level</string>
+    <string name="filter_all_levels">All levels</string>
+    <string name="filter_cooking_time">Maximum Cooking Time</string>
+    <string name="filter_calories">Maximum Calories</string>
+    <string name="filter_time_range">%d min — %d min</string>
+    <string name="filter_cal_range">%d kcal — %d kcal</string>
+    <string name="filter_reset">Reset</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_all_categories">All Categories</string>
+    <string name="home_fetch_random">Fetch random recipes</string>
+    <string name="home_empty">Your cookbook is empty.\nTap + to add your first recipe.</string>
+
+    <!-- Selection mode -->
+    <string name="selection_count">Selected: %d</string>
+    <string name="selection_delete">Delete selected</string>
+    <string name="selection_clear">Clear selection</string>
+
+    <!-- Snackbar -->
+    <string name="snackbar_deleted">%d recipe(s) deleted</string>
+    <string name="snackbar_undo">Undo</string>
+
+    <!-- Favorites -->
+    <string name="favorites_empty">No favorites yet.\nTap the heart on any recipe to save it.</string>
+
+    <!-- Loading -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+
+    <!-- Error -->
+    <string name="error_title_required">Title is required</string>
+    <string name="error_description_required">Description is required</string>
+    <string name="error_field_required">Required</string>
+    <string name="error_ingredients_empty">At least one ingredient is required</string>
+    <string name="error_steps_empty">At least one step is required</string>
+    <string name="error_ingredient_name">Ingredient name is required</string>
+    <string name="error_ingredient_amount">Amount is required</string>
+    <string name="error_step_text">Step text is required</string>
+    <string name="error_loading_recipes">Something went wrong</string>
+
+    <string name="home_random_add">Save to Cookbook</string>
+    <string name="editor_change_photo">Tap to change photo</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_subtitle">Switch between light and dark theme</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Cooking Timer</string>
+    <string name="notif_channel_desc">Alerts when your cooking timer finishes</string>
+    <string name="notif_timer_title">Timer Finished!</string>
+    <string name="notif_timer_text">Your dish %1$s is ready!</string>
+
+    <!-- Timer badge -->
+    <string name="timer_badge_label">Timer</string>
+    <string name="timer_start">Start Timer</string>
+    <string name="timer_cancel">Cancel</string>
+
+    <!-- Timer dialog -->
+    <string name="timer_dialog_title">Start Timer</string>
+    <string name="timer_dialog_subtitle">Adjust the timer duration if needed, then click Start to begin.</string>
+    <string name="timer_dialog_label">Timer Duration (minutes)</string>
+    <string name="timer_dialog_start">Start</string>
+    <string name="timer_dialog_cancel">Cancel</string>
+
+    <!-- Permissions -->
+    <string name="perm_alarm_title">Exact Timer Permission</string>
+    <string name="perm_alarm_rationale">To ensure your cooking timer fires at the right second, this app needs permission to schedule exact alarms. Please grant it in the next screen.</string>
+    <string name="perm_open_settings">Open Settings</string>
+
+    <string name="perm_notif_title">Enable Notifications</string>
+    <string name="perm_notif_rationale">To alert you when your cooking timer finishes — even if the app is closed — this app needs permission to send notifications.</string>
+    <string name="perm_allow">Allow</string>
+
+    <string name="perm_photo_title">Allow photo access</string>
+
+    <string name="perm_photo_rationale">The app needs access to your photos so you can upload a recipe image.</string>
+</resources>
